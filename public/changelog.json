@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T19:47:32.727Z",
+  "updated": "2026-12-17T01:10:49.947Z",
   "entries": [
+    {
+      "version": "2.1.351",
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21351",
+      "publishedAt": "2026-12-16T22:48:43.441Z",
+      "changes": ["Bug fixes and reliability improvements"],
+      "changeCount": 1
+    },
     {
       "version": "2.1.350",
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21350",
@@ -5586,16 +5593,6 @@
         "[Code Review] Fixed reviews ignoring a CLAUDE.md's rules when the pull request edits that file; reviews now use its version from the base branch"
       ],
       "changeCount": 92
-    },
-    {
-      "version": "2.1.291",
-      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21291",
-      "publishedAt": "2026-10-06T03:32:36.856Z",
-      "changes": [
-        "Fixed a regression in 2.1.290 where cloud sessions could drop answers to permission prompts",
-        "Fixed a regression in 2.1.288 where the last messages of a session could be lost when quitting"
-      ],
-      "changeCount": 2
     }
   ]
 }
