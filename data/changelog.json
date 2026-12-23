@@ -1,5 +1,10 @@
 [
   {
+    "version": "2.1.357",
+    "content": "- Bug fixes and reliability improvements",
+    "publishedAt": "2026-12-23T02:55:03.622Z"
+  },
+  {
     "version": "2.1.356",
     "content": "- Bug fixes and reliability improvements",
     "publishedAt": "2026-12-22T18:39:24.378Z"
