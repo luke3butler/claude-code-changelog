@@ -1,5 +1,10 @@
 [
   {
+    "version": "2.1.358",
+    "content": "- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+    "publishedAt": "2026-12-24T03:45:46.127Z"
+  },
+  {
     "version": "2.1.357",
     "content": "- Bug fixes and reliability improvements",
     "publishedAt": "2026-12-23T02:55:03.622Z"
